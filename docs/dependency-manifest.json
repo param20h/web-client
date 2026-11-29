@@ -1,0 +1,20 @@
+{
+  "repository": "param20h/web-client",
+  "component": "web-client-app",
+  "version": "1.0.0",
+  "upstreamDependencies": [
+    {
+      "repositoryId": "param20h/core-lib",
+      "packageName": "@demo/core-lib",
+      "relationship": "direct-dependency",
+      "consumedSymbols": [
+        "verifyToken"
+      ],
+      "callSites": [
+        "src/services/authService.ts",
+        "src/pages/login.ts",
+        "src/pages/admin.ts"
+      ]
+    }
+  ]
+}

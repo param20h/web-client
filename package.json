@@ -1,0 +1,16 @@
+{
+  "name": "@demo/web-client",
+  "version": "1.0.0",
+  "description": "Downstream web client application consuming @demo/core-lib",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@demo/core-lib": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
