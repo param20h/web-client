@@ -1,9 +1,10 @@
 import { verifyToken } from "@demo/core-lib";
+import { parseBearerToken } from "../utils/authHeader";
 
 export function handleLoginSubmission(rawAuthHeader: string): boolean {
-  if (!rawAuthHeader) {
+  const token = parseBearerToken(rawAuthHeader);
+  if (!token) {
     return false;
   }
-  const token = rawAuthHeader.replace(/^Bearer\s+/, "");
   return verifyToken(token);
 }
